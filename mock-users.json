@@ -1,0 +1,166 @@
+[
+  {
+    "fullName": "Aarav Mehta",
+    "email": "aarav.mehta@mindmesh.dev",
+    "password": "Aarav@123",
+    "bio": "Software engineer who enjoys mentoring and simplifying complex topics.",
+    "skillsCanTeach": [
+      { "skill": "Python", "level": "Advanced" },
+      { "skill": "Data Structures", "level": "Intermediate" }
+    ],
+    "skillsWantToLearn": [
+      { "skill": "System Design", "level": "Some Knowledge" },
+      { "skill": "Public Speaking", "level": "Complete Beginner" }
+    ],
+    "availability": ["Weekday Evenings", "Weekends"],
+    "timezone": "IST",
+    "languages": ["English", "Hindi"],
+    "preferredSessionLength": "1 hour"
+  },
+  {
+    "fullName": "Emily Carter",
+    "email": "emily.carter@mindmesh.dev",
+    "password": "Emily@456",
+    "bio": "UX designer passionate about accessibility and clean interfaces.",
+    "skillsCanTeach": [
+      { "skill": "UI/UX Design", "level": "Expert" },
+      { "skill": "Figma", "level": "Advanced" }
+    ],
+    "skillsWantToLearn": [
+      { "skill": "Frontend Development", "level": "Some Knowledge" }
+    ],
+    "availability": ["Weekday Mornings", "Weekday Afternoons"],
+    "timezone": "GMT",
+    "languages": ["English"],
+    "preferredSessionLength": "45 mins"
+  },
+  {
+    "fullName": "Rahul Verma",
+    "email": "rahul.verma@mindmesh.dev",
+    "password": "Rahul@789",
+    "bio": "Computer science student exploring backend and AI concepts.",
+    "skillsCanTeach": [
+      { "skill": "Java", "level": "Intermediate" },
+      { "skill": "SQL", "level": "Intermediate" }
+    ],
+    "skillsWantToLearn": [
+      { "skill": "Machine Learning", "level": "Complete Beginner" }
+    ],
+    "availability": ["Weekday Afternoons", "Weekday Evenings"],
+    "timezone": "IST",
+    "languages": ["English", "Hindi"],
+    "preferredSessionLength": "1.5 hours"
+  },
+  {
+    "fullName": "Neha Kulkarni",
+    "email": "neha.kulkarni@mindmesh.dev",
+    "password": "Neha@2025",
+    "bio": "Classical dancer who loves sharing art and culture.",
+    "skillsCanTeach": [
+      { "skill": "Bharatanatyam", "level": "Advanced" },
+      { "skill": "Stage Performance Confidence", "level": "Intermediate" }
+    ],
+    "skillsWantToLearn": [{ "skill": "Yoga", "level": "Some Knowledge" }],
+    "availability": ["Weekday Mornings", "Weekends"],
+    "timezone": "IST",
+    "languages": ["English", "Marathi"],
+    "preferredSessionLength": "1 hour"
+  },
+  {
+    "fullName": "Daniel Brooks",
+    "email": "daniel.brooks@mindmesh.dev",
+    "password": "Daniel@789",
+    "bio": "Home cook experimenting with international cuisines.",
+    "skillsCanTeach": [
+      { "skill": "Home Cooking", "level": "Advanced" },
+      { "skill": "Italian Cuisine", "level": "Intermediate" }
+    ],
+    "skillsWantToLearn": [{ "skill": "Baking", "level": "Complete Beginner" }],
+    "availability": ["Weekday Evenings", "Weekends"],
+    "timezone": "GMT",
+    "languages": ["English"],
+    "preferredSessionLength": "45 mins"
+  },
+  {
+    "fullName": "Pooja Sharma",
+    "email": "pooja.sharma@mindmesh.dev",
+    "password": "Pooja@456",
+    "bio": "HR professional focused on career growth and communication.",
+    "skillsCanTeach": [
+      { "skill": "Resume Writing", "level": "Expert" },
+      { "skill": "Interview Preparation", "level": "Advanced" }
+    ],
+    "skillsWantToLearn": [
+      { "skill": "Public Speaking", "level": "Intermediate" }
+    ],
+    "availability": ["Weekday Afternoons"],
+    "timezone": "IST",
+    "languages": ["English", "Hindi"],
+    "preferredSessionLength": "30 mins"
+  },
+  {
+    "fullName": "Miguel Alvarez",
+    "email": "miguel.alvarez@mindmesh.dev",
+    "password": "Miguel@321",
+    "bio": "Fitness coach focused on sustainable habits.",
+    "skillsCanTeach": [
+      { "skill": "Strength Training", "level": "Advanced" },
+      { "skill": "Beginner Fitness Coaching", "level": "Expert" }
+    ],
+    "skillsWantToLearn": [
+      { "skill": "Nutrition Planning", "level": "Some Knowledge" }
+    ],
+    "availability": ["Weekday Mornings", "Weekday Evenings"],
+    "timezone": "PST",
+    "languages": ["English", "Spanish"],
+    "preferredSessionLength": "1 hour"
+  },
+  {
+    "fullName": "Ayesha Khan",
+    "email": "ayesha.khan@mindmesh.dev",
+    "password": "Ayesha@852",
+    "bio": "Reader and aspiring writer who enjoys thoughtful discussions.",
+    "skillsCanTeach": [
+      { "skill": "Creative Writing", "level": "Intermediate" },
+      { "skill": "Reading Comprehension", "level": "Advanced" }
+    ],
+    "skillsWantToLearn": [
+      { "skill": "Poetry Writing", "level": "Complete Beginner" }
+    ],
+    "availability": ["Weekday Evenings", "Weekends"],
+    "timezone": "IST",
+    "languages": ["English", "Urdu"],
+    "preferredSessionLength": "1.5 hours"
+  },
+  {
+    "fullName": "Thomas Müller",
+    "email": "thomas.muller@mindmesh.dev",
+    "password": "Thomas@147",
+    "bio": "Language enthusiast who enjoys cultural exchange.",
+    "skillsCanTeach": [{ "skill": "German Conversation", "level": "Expert" }],
+    "skillsWantToLearn": [
+      { "skill": "Spanish Language", "level": "Complete Beginner" }
+    ],
+    "availability": ["Weekday Afternoons", "Weekends"],
+    "timezone": "GMT",
+    "languages": ["German", "English"],
+    "preferredSessionLength": "1 hour"
+  },
+  {
+    "fullName": "James O’Connor",
+    "email": "james.oconnor@mindmesh.dev",
+    "password": "James@258",
+    "bio": "Photography hobbyist who enjoys teaching beginners.",
+    "skillsCanTeach": [
+      { "skill": "Photography Basics", "level": "Advanced" },
+      { "skill": "Composition and Framing", "level": "Intermediate" }
+    ],
+    "skillsWantToLearn": [
+      { "skill": "Photo Editing", "level": "Some Knowledge" }
+    ],
+    "availability": ["Weekends"],
+    "timezone": "PST",
+    "languages": ["English"],
+    "preferredSessionLength": "2 hours"
+  }
+]
